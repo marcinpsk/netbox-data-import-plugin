@@ -45,7 +45,7 @@ services:
       - "8000:8000"
 
   postgres:
-    image: postgres:18
+    image: postgres:19
     # 64MB default /dev/shm leaks DSM segments under parallel test runs and
     # then fails every test-DB build; 512m gives parallel workers headroom.
     shm_size: 512m
